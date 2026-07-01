@@ -1,0 +1,30 @@
+import { Router } from 'express';
+import { authRouter } from './auth.js';
+import { clientsRouter } from './clients.js';
+import { dashboardRouter } from './dashboard.js';
+import { deliveriesRouter } from './deliveries.js';
+import { driversRouter } from './drivers.js';
+import { inventoryRouter } from './inventory.js';
+import { notificationsRouter } from './notifications.js';
+import { ordersRouter } from './orders.js';
+import { productsRouter } from './products.js';
+import { reportsRouter } from './reports.js';
+import { searchRouter } from './search.js';
+import { warehousesRouter } from './warehouses.js';
+import { vehiclesRouter } from './vehicles.js';
+
+export const apiRouter = Router();
+
+apiRouter.use('/auth', authRouter);
+apiRouter.use('/dashboard', dashboardRouter);
+apiRouter.use('/clients', clientsRouter);
+apiRouter.use('/products', productsRouter);
+apiRouter.use('/warehouses', warehousesRouter);
+apiRouter.use('/inventory', inventoryRouter);
+apiRouter.use('/orders', ordersRouter);
+apiRouter.use('/deliveries', deliveriesRouter);
+apiRouter.use('/drivers', driversRouter);
+apiRouter.use('/vehicles', vehiclesRouter);
+apiRouter.use('/reports', reportsRouter);
+apiRouter.use('/search', searchRouter);
+apiRouter.use('/notifications', notificationsRouter);

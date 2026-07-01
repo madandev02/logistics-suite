@@ -1,0 +1,16 @@
+{
+  "name": "logistics-suite",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @logistics-suite/api",
+    "build": "npm run build --workspace @logistics-suite/api && npm run build --workspace @logistics-suite/web",
+    "start": "npm run start --workspace @logistics-suite/api",
+    "seed": "psql -f database/01-schema.sql && psql -f database/02-seed.sql"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0"
+  }
+}

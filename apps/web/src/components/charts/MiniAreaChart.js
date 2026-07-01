@@ -1,0 +1,5 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Area, AreaChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+export function MiniAreaChart({ data, dataKey = 'value' }) {
+    return (_jsx(ResponsiveContainer, { width: "100%", height: 280, children: _jsxs(AreaChart, { data: data, children: [_jsx("defs", { children: _jsxs("linearGradient", { id: "chartFill", x1: "0", y1: "0", x2: "0", y2: "1", children: [_jsx("stop", { offset: "0%", stopColor: "#2563EB", stopOpacity: 0.35 }), _jsx("stop", { offset: "100%", stopColor: "#2563EB", stopOpacity: 0.02 })] }) }), _jsx(XAxis, { dataKey: "label", tick: { fill: '#94A3B8', fontSize: 12 }, axisLine: false, tickLine: false }), _jsx(YAxis, { tick: { fill: '#94A3B8', fontSize: 12 }, axisLine: false, tickLine: false }), _jsx(Tooltip, { contentStyle: { background: '#111C2D', border: '1px solid rgba(255,255,255,.08)', borderRadius: 14 } }), _jsx(Area, { type: "monotone", dataKey: dataKey, stroke: "#2563EB", fill: "url(#chartFill)", strokeWidth: 2 })] }) }));
+}

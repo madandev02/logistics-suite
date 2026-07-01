@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.vscode
+apps/**/node_modules
+apps/**/dist
+apps/**/.vite
+apps/**/coverage
+*.log
